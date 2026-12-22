@@ -4,12 +4,11 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>PetSmartTech | Smart Pet Combo B2B</title>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 :root{--dark:#1b3b26;--dark2:#254c33;--cream:#f5f0e1;--cream2:#fcfaf4;--gold:#e6d39c;--line:rgba(230,211,156,.35);--muted:#c3d1c5;}
 *{margin:0;padding:0;box-sizing:border-box;}
-body{font-family:'Inter',Arial,sans-serif;background:var(--cream);color:#2c3e30;line-height:1.6;}
-h1,h2,h3,.logo{font-family:'Playfair Display',Georgia,serif;}
+body{font-family:Arial,sans-serif;background:var(--cream);color:#2c3e30;line-height:1.6;}
+h1,h2,h3,.logo{font-family:Georgia,serif;}
 
 .topbar{background:var(--dark);color:#dce7df;font-size:12px;padding:8px 5%;display:flex;justify-content:space-between;flex-wrap:wrap;}
 .header{background:var(--cream2);padding:14px 5%;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #e2dac6;flex-wrap:wrap;position:sticky;top:0;z-index:50;}
@@ -25,7 +24,7 @@ h1,h2,h3,.logo{font-family:'Playfair Display',Georgia,serif;}
 .hero-text p{font-size:15px;color:#5c7265;margin-bottom:20px;}
 .badges{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:20px;}
 .badge{border:1px solid var(--dark);padding:6px 12px;border-radius:30px;font-size:12px;background:#fff;color:var(--dark);}
-.btn{background:var(--dark);color:#fff;padding:10px 20px;border:none;border-radius:6px;font-size:14px;text-decoration:none;display:inline-block;}
+.btn{background:var(--dark);color:#fff;padding:10px 20px;border-radius:6px;font-size:14px;text-decoration:none;display:inline-block;}
 
 /* Products Dark */
 .products-dark{background:var(--dark);color:#fff;padding:28px 4%;border-radius:22px;margin:26px 4%;}
@@ -51,40 +50,11 @@ h1,h2,h3,.logo{font-family:'Playfair Display',Georgia,serif;}
 .pd-table td{padding:8px 10px;border-bottom:1px solid var(--line);color:#dce7df;}
 
 /* 竖版产品详情长图区 */
-.detail-banner{
-  margin-top: 36px;
-  background: #203f29;
-  border: 1px solid var(--line);
-  border-radius: 18px;
-  padding: 28px 20px 36px;
-  text-align: center;
-}
-.detail-banner h3{
-  color: #fff;
-  font-size: 24px;
-  margin-bottom: 8px;
-}
-.detail-banner p{
-  color: var(--muted);
-  font-size: 13px;
-  margin-bottom: 24px;
-}
-.detail-long-img{
-  max-width: 760px;
-  width: 100%;
-  margin: 0 auto;
-  border-radius: 12px;
-  overflow: hidden;
-  box-shadow: 0 16px 40px rgba(0,0,0,.35);
-  background: #fff;
-  padding: 10px;
-}
-.detail-long-img img{
-  width: 100%;
-  height: auto;
-  display: block;
-  border-radius: 6px;
-}
+.detail-banner{margin-top:36px;background:#203f29;border:1px solid var(--line);border-radius:18px;padding:28px 20px 36px;text-align:center;}
+.detail-banner h3{color:#fff;font-size:24px;margin-bottom:8px;}
+.detail-banner p{color:var(--muted);font-size:13px;margin-bottom:24px;}
+.detail-long-img{max-width:760px;width:100%;margin:0 auto;border-radius:12px;overflow:hidden;box-shadow:0 16px 40px rgba(0,0,0,.35);background:#fff;padding:10px;}
+.detail-long-img img{width:100%;height:auto;display:block;border-radius:6px;}
 
 /* QC */
 .qc-dark{background:radial-gradient(circle at top left,#234a32,#163020);color:#fff;padding:32px 4%;margin:26px 4%;border-radius:22px;display:grid;grid-template-columns:320px 1fr;gap:30px;}
@@ -114,29 +84,24 @@ h1,h2,h3,.logo{font-family:'Playfair Display',Georgia,serif;}
 /* Contact & Quote */
 .contact-quote-section{background:linear-gradient(180deg,#f3ecd8,#f8f4e8);padding:56px 5%;}
 .cq-title-wrap{text-align:center;margin-bottom:30px;}
-.cq-title-wrap h2{font-family:'Playfair Display',Georgia,serif;font-size:36px;color:#18271c;margin-bottom:6px;border:none;padding:0;}
+.cq-title-wrap h2{font-family:Georgia,serif;font-size:36px;color:#18271c;margin-bottom:6px;border:none;padding:0;}
 .cq-title-wrap p{font-size:14px;color:#5b6b5d;}
-
 .cq-card{max-width:1060px;margin:0 auto;background:#fdfbf5;border:1px solid #ded5be;border-radius:18px;box-shadow:0 12px 32px rgba(24,39,28,.08);display:grid;grid-template-columns:360px 1fr;overflow:hidden;}
 .cq-left{padding:28px 24px;border-right:1px solid #e5ddc9;}
 .cq-left h3{font-size:18px;color:#18271c;text-align:center;margin-bottom:18px;}
-.cq-item{display:flex;align-items:center;gap:12px;padding:12px 14px;margin-bottom:12px;border:1px solid #dcd3bd;border-radius:10px;background:#fff;position:relative;}
-.cq-item .ico{width:34px;height:34px;border-radius:50%;border:1px solid #b9ae94;display:flex;align-items:center;justify-content:center;font-size:15px;color:#18271c;flex-shrink:0;}
+.cq-item{display:flex;align-items:center;gap:12px;padding:12px 14px;margin-bottom:12px;border:1px solid #dcd3bd;border-radius:10px;background:#fff;}
+.cq-item .ico{width:34px;height:34px;border-radius:50%;border:1px solid #b9ae94;display:flex;align-items:center;justify-content:center;font-size:15px;color:#18271c;}
 .cq-item .txt strong{display:block;font-size:13px;color:#18271c;}
 .cq-item .txt span{font-size:11.5px;color:#647266;}
-.cq-item .arrow{margin-left:auto;width:22px;height:22px;border-radius:50%;border:1px solid #d5cbb4;display:flex;align-items:center;justify-content:center;font-size:11px;color:#5b6b5d;}
 .cq-terms{margin-top:16px;padding:14px 16px;border:1px solid #dcd3bd;border-radius:10px;background:#fff;}
-.cq-terms h4{font-size:13px;color:#18271c;margin-bottom:8px;display:flex;align-items:center;gap:6px;}
+.cq-terms h4{font-size:13px;color:#18271c;margin-bottom:8px;}
 .cq-terms ul{list-style:none;font-size:12px;color:#4f5e52;line-height:1.8;}
-.cq-terms li::before{content:"• ";color:#18271c;}
 .cq-right{padding:28px 30px;}
 .cq-right h3{font-size:18px;color:#18271c;text-align:center;margin-bottom:18px;}
 .cq-form-row{display:grid;grid-template-columns:140px 1fr;align-items:center;gap:12px;margin-bottom:12px;}
 .cq-form-row label{font-size:13px;color:#2c3b2f;font-weight:500;}
 .cq-form-row input,.cq-form-row select{width:100%;padding:9px 12px;border:1px solid #d5ccb7;border-radius:6px;background:#fff;font-size:13px;color:#18271c;font-family:inherit;}
-.cq-form-row input:focus,.cq-form-row select:focus{outline:none;border-color:#1b3b26;}
-.cq-submit{width:100%;background:#1b3b26;color:#fff;border:none;border-radius:8px;padding:13px;font-size:14px;font-weight:600;cursor:pointer;margin-top:8px;transition:.25s;}
-.cq-submit:hover{background:#274f36;}
+.cq-submit{width:100%;background:#1b3b26;color:#fff;border:none;border-radius:8px;padding:13px;font-size:14px;font-weight:600;cursor:pointer;margin-top:8px;}
 .cq-note{text-align:center;font-size:11.5px;color:#6b7a6d;margin-top:10px;}
 
 .footer{background:var(--dark);color:#b8c9be;text-align:center;padding:20px;font-size:12px;}
@@ -170,7 +135,9 @@ h1,h2,h3,.logo{font-family:'Playfair Display',Georgia,serif;}
 
 <!-- 1. HOME -->
 <section class="hero" id="home">
-  <div class="img-box-large">[ 放 网站首页 Banner大图 ]</div>
+  <div class="img-box-large">
+    <img src="Banner.png" alt="Smart Pet Combo Banner">
+  </div>
   <div class="hero-text">
     <h1>Smart Pet Water Fountain &amp; Feeder Combo Manufacturer</h1>
     <p>2-in-1 feeding &amp; hydration, APP remote control, UV sterilization, whisper-quiet pump. OEM/ODM for global B2B brands.</p>
@@ -204,31 +171,32 @@ h1,h2,h3,.logo{font-family:'Playfair Display',Georgia,serif;}
     </div>
     <div class="pd-cards">
       <div class="pd-card">
-        <div class="p-img">[ 产品主图1 ]</div>
+        <div class="p-img"><img src="Products1.png" alt="Product 1"></div>
         <h3>Smart Combo 2-in-1</h3>
         <ul><li>Capacity: 3L-5L</li><li>APP Remote Control</li><li>UV Sterilization</li><li>MOQ: 100 PCS</li><li>Port: Shenzhen</li></ul>
         <button class="btn-gold">View Details</button>
       </div>
       <div class="pd-card">
-        <div class="p-img">[ 产品主图2 ]</div>
+        <div class="p-img"><img src="Products2.png" alt="Product 2"></div>
         <h3>APP Remote Scheduling</h3>
         <ul><li>Smart App Control</li><li>Anti-Dry Burn</li><li>Whisper Pump</li><li>MOQ: 100 PCS</li><li>Port: Shenzhen</li></ul>
         <button class="btn-gold">View Details</button>
       </div>
       <div class="pd-card">
-        <div class="p-img">[ 产品主图3 ]</div>
+        <div class="p-img"><img src="Products3.png" alt="Product 3"></div>
         <h3>304 Stainless Steel + UV</h3>
         <ul><li>Detachable Cleaning</li><li>Food-grade Material</li><li>UV Module</li><li>MOQ: 100 PCS</li><li>Port: Shenzhen</li></ul>
         <button class="btn-gold">View Details</button>
       </div>
       <div class="pd-card">
-        <div class="p-img">[ 定制包装图 ]</div>
+        <div class="p-img"><img src="Products4.png" alt="Custom Export Packing"></div>
         <h3>Custom Export Packing</h3>
         <ul><li>Logo Printing</li><li>Color Box</li><li>Multi-language Manual</li><li>MOQ: 100 PCS</li><li>Port: Shenzhen</li></ul>
         <button class="btn-gold">Request Quote</button>
       </div>
     </div>
   </div>
+
   <table class="pd-table">
     <tr><th>Product</th><th>Model</th><th>Capacity</th><th>Function</th><th>Packing</th><th>MOQ</th></tr>
     <tr><td>Smart Combo</td><td>PSC-01</td><td>3L / 5L</td><td>Water + Feeder + APP + UV</td><td>Color Box</td><td>100 PCS</td></tr>
@@ -239,7 +207,7 @@ h1,h2,h3,.logo{font-family:'Playfair Display',Georgia,serif;}
     <h3>Product Detail Overview</h3>
     <p>Core functions, specifications, packaging and certification in one view.</p>
     <div class="detail-long-img">
-      <img src="detail.jpg" alt="Smart Pet Combo Detail Long Image">
+      <img src="Products5.png" alt="Smart Pet Combo Detail Long Image">
     </div>
   </div>
 </section>
@@ -247,7 +215,9 @@ h1,h2,h3,.logo{font-family:'Playfair Display',Georgia,serif;}
 <!-- 3. QC -->
 <section class="qc-dark" id="qc">
   <div class="qc-cert">
-    <div class="cert-img">[ 放 一张大证书图：CE/FCC/ISO9001 认证拼图 ]</div>
+    <div class="cert-img">
+      <img src="License.png" alt="Certificates">
+    </div>
     <p>CE · FCC · RoHS · ISO9001 · BSCI CERTIFIED</p>
   </div>
   <div class="qc-right">
@@ -276,7 +246,11 @@ h1,h2,h3,.logo{font-family:'Playfair Display',Georgia,serif;}
 <section class="section" id="about" style="background:#fcfaf4;">
   <h2>About Us</h2>
   <div class="card-grid">
-    <div class="card"><div class="img-box">[ 放 公司实力图 ]</div><h3>Company Profile</h3><p>Professional smart pet hardware manufacturer serving global B2B clients.</p></div>
+    <div class="card">
+      <div class="img-box"><img src="Company.png" alt="Company Strength"></div>
+      <h3>Company Profile</h3>
+      <p>Professional smart pet hardware manufacturer serving global B2B clients.</p>
+    </div>
     <div class="card"><h3>10,000㎡ Factory</h3><p>5 automatic lines, monthly capacity 500K units.</p></div>
     <div class="card"><h3>Certificates</h3><p>CE / FCC / RoHS / ISO9001 / BSCI.</p></div>
   </div>
@@ -286,10 +260,10 @@ h1,h2,h3,.logo{font-family:'Playfair Display',Georgia,serif;}
 <section class="section" id="factory">
   <h2>Factory Show</h2>
   <div class="card-grid">
-    <div class="card"><div class="img-box">[ 放 注塑车间 ]</div><h3>Injection Workshop</h3><p>Precision molds and automatic injection.</p></div>
-    <div class="card"><div class="img-box">[ 放 无尘组装线 ]</div><h3>Dust-free Assembly</h3><p>5 lines with ESD protection and SOP standard.</p></div>
-    <div class="card"><div class="img-box">[ 放 老化测试室 ]</div><h3>Aging Test Room</h3><p>100% aging test for pump stability and leak proof.</p></div>
-    <div class="card"><div class="img-box">[ 放 成品仓库 ]</div><h3>Warehouse</h3><p>Barcode management and fast container loading.</p></div>
+    <div class="card"><div class="img-box"><img src="f1.png" alt="Injection Workshop"></div><h3>Injection Workshop</h3><p>Precision molds and automatic injection.</p></div>
+    <div class="card"><div class="img-box"><img src="f2.png" alt="Dust-free Assembly"></div><h3>Dust-free Assembly</h3><p>5 lines with ESD protection and SOP standard.</p></div>
+    <div class="card"><div class="img-box"><img src="f3.jpeg" alt="Aging Test Room"></div><h3>Aging Test Room</h3><p>100% aging test for pump stability and leak proof.</p></div>
+    <div class="card"><div class="img-box"><img src="f4.png" alt="Warehouse"></div><h3>Warehouse</h3><p>Barcode management and fast container loading.</p></div>
   </div>
 </section>
 
@@ -299,54 +273,28 @@ h1,h2,h3,.logo{font-family:'Playfair Display',Georgia,serif;}
     <h2>Contact &amp; Quote</h2>
     <p>Send Your Bulk Inquiry for Smart Pet Combo</p>
   </div>
-
   <div class="cq-card">
     <div class="cq-left">
       <h3>Get in Touch</h3>
-      <div class="cq-item">
-        <div class="ico">📞</div>
-        <div class="txt"><strong>WhatsApp</strong><span>+86 XXX XXXX XXXX</span></div>
-        <div class="arrow">+</div>
-      </div>
-      <div class="cq-item">
-        <div class="ico">✉</div>
-        <div class="txt"><strong>Email</strong><span>sales@petsmarttech.com</span></div>
-        <div class="arrow">@</div>
-      </div>
-      <div class="cq-item">
-        <div class="ico">◎</div>
-        <div class="txt"><strong>Factory Address</strong><span>Pet Smart Industrial Zone, Shenzhen, China</span></div>
-        <div class="arrow">›</div>
-      </div>
-      <div class="cq-item">
-        <div class="ico">✓</div>
-        <div class="txt"><strong>Business Hours</strong><span>Mon–Fri, 9:00–18:00</span></div>
-        <div class="arrow">›</div>
-      </div>
+      <div class="cq-item"><div class="ico">📞</div><div class="txt"><strong>WhatsApp</strong><span>+86 XXX XXXX XXXX</span></div></div>
+      <div class="cq-item"><div class="ico">✉</div><div class="txt"><strong>Email</strong><span>sales@petsmarttech.com</span></div></div>
+      <div class="cq-item"><div class="ico">◎</div><div class="txt"><strong>Factory Address</strong><span>Pet Smart Industrial Zone, Shenzhen, China</span></div></div>
+      <div class="cq-item"><div class="ico">✓</div><div class="txt"><strong>Business Hours</strong><span>Mon–Fri, 9:00–18:00</span></div></div>
       <div class="cq-terms">
         <h4>🌐 Trade Terms</h4>
-        <ul>
-          <li>FOB Shenzhen / Ningbo</li>
-          <li>CIF Global Ports</li>
-          <li>Payment: T/T, L/C</li>
-        </ul>
+        <ul><li>FOB Shenzhen / Ningbo</li><li>CIF Global Ports</li><li>Payment: T/T, L/C</li></ul>
       </div>
     </div>
-
     <div class="cq-right">
       <h3>Request a Quote</h3>
       <form>
-        <div class="cq-form-row"><label>Your Name</label><input type="text" placeholder="Ahmed" value="Ahmed"></div>
-        <div class="cq-form-row"><label>Company Name</label><input type="text" placeholder="Global Pet Trading Co." value="Global Pet Trading Co."></div>
-        <div class="cq-form-row"><label>Email</label><input type="email" placeholder="ahmed@example.com" value="ahmed@example.com"></div>
-        <div class="cq-form-row"><label>Product Interest</label><input type="text" placeholder="Smart Pet Water Fountain & Feeder Combo" value="Smart Pet Water Fountain & Feeder Combo"></div>
-        <div class="cq-form-row"><label>Quantity</label><input type="text" placeholder="1 x 20ft" value="1 x 20ft"></div>
-        <div class="cq-form-row"><label>Destination Port</label>
-          <select>
-            <option>Casablanca</option><option>Los Angeles</option><option>Hamburg</option><option>Dubai</option>
-          </select>
-        </div>
-        <div class="cq-form-row"><label>Message</label><input type="text" placeholder="Please send price and delivery time." value="Please send price and delivery time."></div>
+        <div class="cq-form-row"><label>Your Name</label><input type="text" value="Ahmed"></div>
+        <div class="cq-form-row"><label>Company Name</label><input type="text" value="Global Pet Trading Co."></div>
+        <div class="cq-form-row"><label>Email</label><input type="email" value="ahmed@example.com"></div>
+        <div class="cq-form-row"><label>Product Interest</label><input type="text" value="Smart Pet Water Fountain & Feeder Combo"></div>
+        <div class="cq-form-row"><label>Quantity</label><input type="text" value="1 x 20ft"></div>
+        <div class="cq-form-row"><label>Destination Port</label><select><option>Casablanca</option><option>Los Angeles</option><option>Hamburg</option><option>Dubai</option></select></div>
+        <div class="cq-form-row"><label>Message</label><input type="text" value="Please send price and delivery time."></div>
         <button type="button" class="cq-submit">Send Inquiry</button>
         <div class="cq-note">Our team will reply within 24 hours.</div>
       </form>

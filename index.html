@@ -4,99 +4,235 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>PetSmartTech | Smart Pet Water Fountain & Feeder Combo B2B</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-* {margin:0;padding:0;box-sizing:border-box;font-family:Arial,Helvetica,sans-serif;}
-body {color:#222;line-height:1.6;}
-header {background:#0b3d91;color:#fff;padding:18px 5%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;}
-header h1 {font-size:22px;}
-nav a {color:#fff;text-decoration:none;margin:0 10px;font-size:14px;}
-.hero {background:linear-gradient(135deg,#0b3d91,#1e88e5);color:#fff;padding:80px 5%;text-align:center;}
-.hero h2 {font-size:36px;margin-bottom:15px;}
-.hero p {font-size:18px;margin-bottom:25px;}
-.btn {background:#ff9800;color:#fff;padding:12px 28px;border:none;border-radius:4px;font-size:16px;cursor:pointer;text-decoration:none;}
-section {padding:60px 5%;}
-h3 {font-size:28px;margin-bottom:20px;color:#0b3d91;border-left:5px solid #ff9800;padding-left:12px;}
-.grid {display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px;margin-top:20px;}
-.card {border:1px solid #ddd;border-radius:8px;padding:20px;background:#fff;box-shadow:0 2px 8px rgba(0,0,0,.05);}
-.img-placeholder {background:#eef3fa;height:180px;display:flex;align-items:center;justify-content:center;color:#0b3d91;border-radius:6px;margin-bottom:12px;font-weight:bold;}
-.stats {display:flex;flex-wrap:wrap;gap:20px;justify-content:center;margin-top:20px;}
-.stat {text-align:center;min-width:150px;}
-.stat b {font-size:30px;color:#0b3d91;display:block;}
-form {max-width:500px;margin-top:20px;}
-form input, form textarea {width:100%;padding:10px;margin-bottom:10px;border:1px solid #ccc;border-radius:4px;}
-footer {background:#222;color:#aaa;text-align:center;padding:25px;font-size:13px;margin-top:40px;}
+:root{
+  --dark:#103526; --dark2:#1b4d38; --cream:#f7f3e8; --cream2:#fcfaf4;
+  --gold:#d9b45b; --text:#243b2f; --muted:#5c7265; --line:#e2dac6;
+}
+*{margin:0;padding:0;box-sizing:border-box;}
+body{font-family:'Inter',Arial,sans-serif;background:var(--cream);color:var(--text);line-height:1.65;}
+h1,h2,h3,.logo{font-family:'Playfair Display',Georgia,serif;}
+
+.topbar{background:var(--dark);color:#dce7df;font-size:12px;padding:8px 5%;display:flex;justify-content:space-between;flex-wrap:wrap;}
+.header{background:var(--cream2);padding:14px 5%;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line);flex-wrap:wrap;position:sticky;top:0;z-index:50;box-shadow:0 2px 12px rgba(16,53,38,.05);}
+.logo{font-size:24px;color:var(--dark);letter-spacing:1px;}
+.nav{display:flex;gap:22px;font-size:14px;flex-wrap:wrap;font-weight:500;}
+.nav a{color:var(--dark);text-decoration:none;position:relative;padding-bottom:2px;}
+.nav a::after{content:"";position:absolute;left:0;bottom:0;width:0;height:2px;background:var(--gold);transition:.3s;}
+.nav a:hover::after{width:100%;}
+
+.section{padding:60px 5%;}
+.section h2{font-size:30px;color:var(--dark);margin-bottom:26px;padding-left:16px;position:relative;}
+.section h2::before{content:"";position:absolute;left:0;top:6px;bottom:6px;width:5px;background:var(--gold);border-radius:3px;}
+.card-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:22px;}
+.card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:20px;box-shadow:0 6px 18px rgba(16,53,38,.04);transition:.3s;}
+.card:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(16,53,38,.10);}
+.card h3{font-size:18px;margin-bottom:8px;color:var(--dark);}
+.card p{font-size:13.5px;color:var(--muted);}
+
+.img-box{width:100%;height:170px;background:#e9e2d0;border:2px dashed #b8ad92;border-radius:8px;display:flex;align-items:center;justify-content:center;color:#6b614a;font-size:13px;font-weight:600;margin-bottom:12px;text-align:center;padding:10px;}
+.img-box-large{width:100%;height:320px;background:#e9e2d0;border:2px dashed #b8ad92;border-radius:12px;display:flex;align-items:center;justify-content:center;color:#6b614a;font-size:15px;font-weight:600;text-align:center;padding:10px;}
+
+.hero{display:grid;grid-template-columns:1fr 1.05fr;gap:38px;padding:50px 5%;background:linear-gradient(120deg,var(--cream2),#f0ead9);align-items:center;}
+.hero-text h1{font-size:38px;color:var(--dark);line-height:1.2;margin-bottom:16px;}
+.hero-text p{font-size:15px;color:var(--muted);margin-bottom:22px;}
+.badges{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:24px;}
+.badge{border:1px solid var(--dark);padding:7px 14px;border-radius:30px;font-size:12px;background:#fff;color:var(--dark);font-weight:500;}
+.btns{display:flex;gap:12px;flex-wrap:wrap;}
+.btn{background:var(--dark);color:#fff;padding:12px 24px;border:none;border-radius:6px;font-size:14px;cursor:pointer;text-decoration:none;display:inline-block;font-weight:600;transition:.25s;}
+.btn:hover{background:var(--dark2);transform:translateY(-2px);}
+.btn2{background:transparent;color:var(--dark);border:1.5px solid var(--dark);}
+.btn2:hover{background:var(--dark);color:#fff;}
+
+.quickbar{background:var(--dark);color:#f4efe0;padding:14px 5%;display:flex;justify-content:space-around;flex-wrap:wrap;font-size:13px;gap:10px;font-weight:500;}
+.stats{display:flex;flex-wrap:wrap;gap:20px;justify-content:space-around;margin-top:26px;background:linear-gradient(135deg,var(--dark),#1f5a42);color:#fff;padding:30px 20px;border-radius:14px;}
+.stat{text-align:center;min-width:130px;}
+.stat b{font-size:30px;display:block;color:var(--gold);font-family:'Playfair Display',serif;}
+.stat span{font-size:13px;color:#d9e6dd;}
+
+/* 工厂展示专属高级排版 */
+.factory-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:24px;margin-top:10px;}
+.factory-card{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:0 8px 24px rgba(16,53,38,.06);transition:.3s;}
+.factory-card:hover{transform:translateY(-4px);box-shadow:0 16px 34px rgba(16,53,38,.12);}
+.factory-card .img-box{height:220px;margin:0;border-radius:0;border:none;border-bottom:1px solid var(--line);}
+.factory-content{padding:22px;}
+.factory-content h3{font-size:20px;color:var(--dark);margin-bottom:10px;}
+.factory-content p{font-size:14px;color:var(--muted);margin-bottom:8px;}
+.factory-tags{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px;}
+.factory-tags span{background:#efe8d7;color:var(--dark);padding:5px 10px;border-radius:20px;font-size:12px;font-weight:600;}
+
+.qc-layout{display:grid;grid-template-columns:1.05fr 1fr;gap:26px;margin-top:26px;align-items:stretch;}
+.qc-box{background:#fff;border:1px solid var(--line);border-radius:14px;padding:24px;box-shadow:0 6px 18px rgba(16,53,38,.04);}
+.qc-box h3{font-size:20px;color:var(--dark);margin-bottom:14px;}
+.flow{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px;background:#efe8d7;padding:18px;border-radius:12px;justify-content:center;align-items:center;}
+.flow span{background:#fff;color:var(--dark);padding:9px 14px;border-radius:30px;font-size:13px;font-weight:600;border:1px solid var(--line);}
+
+.contact-grid{display:grid;grid-template-columns:1fr 1.2fr;gap:26px;}
+.form-box{background:#fff;padding:24px;border:1px solid var(--line);border-radius:12px;}
+.form-box input,.form-box textarea{width:100%;padding:12px;margin-bottom:12px;border:1px solid #d5cebc;border-radius:6px;font-family:inherit;font-size:14px;}
+.footer{background:var(--dark);color:#b8c9be;text-align:center;padding:26px;font-size:12.5px;}
+@media(max-width:900px){.hero{grid-template-columns:1fr;}.hero-text h1{font-size:30px;}.contact-grid,.qc-layout,.factory-grid{grid-template-columns:1fr;}}
 </style>
 </head>
 <body>
-<header>
-  <h1>PetSmartTech</h1>
-  <nav>
+
+<div class="topbar">
+  <span>Smart Pet Hardware Source Factory · FOB/CIF Global Shipping · CE/FCC Certified</span>
+  <span>English | Chinese | Online Inquiry</span>
+</div>
+
+<div class="header">
+  <div class="logo">PetSmartTech</div>
+  <div class="nav">
     <a href=" ">Home</a >
     <a href="#about">About Us</a >
     <a href="#products">Products</a >
     <a href="#factory">Factory Show</a >
     <a href="#contact">Contact Us</a >
-  </nav>
-</header>
-<div class="hero" id="home">
-  <h2>Smart Care, Always There</h2>
-  <p>2-in-1 Smart Pet Water Fountain & Feeder Combo | OEM/ODM Manufacturer</p >
-  <a class="btn" href="#contact">Get a Quote</a >
+  </div>
 </div>
-<section id="about">
-  <h3>About Us</h3>
-  <div class="img-placeholder">[ 插入公司实力展示图：工厂全景 + 10000㎡/月产50万台 ]</div>
-  <p>PetSmartTech is a professional manufacturer specializing in smart pet hardware. With 10,000㎡ facility, 5 automatic production lines, and ISO9001/BSCI certification, we provide reliable OEM/ODM solutions for global brands and distributors.</p >
+
+<!-- 1. HOME -->
+<section class="hero" id="home">
+  <div class="img-box-large">[ 放 Banner大图：宠物使用一体机场景图 ]</div>
+  <div class="hero-text">
+    <h1>Smart Pet Water Fountain &amp; Feeder Combo Manufacturer</h1>
+    <p>2-in-1 feeding &amp; hydration, APP remote control, UV sterilization, whisper-quiet pump. OEM/ODM for global B2B brands.</p >
+    <div class="badges">
+      <span class="badge">Low MOQ</span><span class="badge">CE/FCC/RoHS</span><span class="badge">FOB/CIF Global Ports</span>
+    </div>
+    <div class="btns">
+      <a class="btn" href="#products">View Products</a >
+      <a class="btn btn2" href="#contact">Inquiry Now</a >
+    </div>
+  </div>
+</section>
+
+<div class="quickbar">
+  <span>2-in-1 Smart Combo</span><span>APP Remote Control</span><span>UV Sterilization</span><span>OEM Custom Packaging</span><span>Strict QC</span>
+</div>
+
+<!-- 2. ABOUT US -->
+<section class="section" id="about" style="background:var(--cream2);">
+  <h2>About Us</h2>
+  <div class="card-grid">
+    <div class="card">
+      <div class="img-box">[ 放 公司实力图 ]</div>
+      <h3>Company Profile</h3>
+      <p>Professional smart pet hardware manufacturer integrating R&amp;D, production and QC, serving global B2B clients.</p >
+    </div>
+    <div class="card"><h3>10,000㎡ Factory</h3><p>5 automatic production lines, standardized workshop, stable monthly capacity.</p ></div>
+    <div class="card"><h3>Certificates</h3><p>CE / FCC / RoHS / ISO9001 / BSCI certified, supporting target market clearance.</p ></div>
+  </div>
   <div class="stats">
-    <div class="stat"><b>10,000㎡</b>Factory</div>
-    <div class="stat"><b>500K</b>Monthly Capacity</div>
-    <div class="stat"><b>CE/FCC</b>Certified</div>
+    <div class="stat"><b>10,000㎡</b><span>Factory Area</span></div>
+    <div class="stat"><b>500K</b><span>Monthly Capacity</span></div>
+    <div class="stat"><b>5</b><span>Automatic Lines</span></div>
+    <div class="stat"><b>24H</b><span>Inquiry Response</span></div>
   </div>
 </section>
-<section id="products" style="background:#f7f9fc;">
-  <h3>Products</h3>
-  <div class="grid">
-    <div class="card">
-      <div class="img-placeholder">[ 产品主图1：白底整体图 ]</div>
-      <h4>Smart Combo 2-in-1</h4>
-      <p>3-5L capacity, APP remote control, UV sterilization, anti-dry burn, whisper-quiet pump.</p >
+
+<!-- 3. PRODUCTS -->
+<section class="section" id="products">
+  <h2>Products · Smart Combo Series</h2>
+  <div class="card-grid">
+    <div class="card"><div class="img-box">[ 放 产品主图1 ]</div><h3>2-in-1 Smart Combo</h3><p>3-5L capacity, APP control, UV sterilization, anti-dry burn, quiet pump.</p ></div>
+    <div class="card"><div class="img-box">[ 放 产品主图2 ]</div><h3>APP Remote Scheduling</h3><p>Smartphone feeding &amp; hydration anytime, ideal for busy families.</p ></div>
+    <div class="card"><div class="img-box">[ 放 产品主图3 ]</div><h3>304 Stainless Steel + UV</h3><p>Detachable cleaning, food-grade material, hygienic and durable.</p ></div>
+  </div>
+  <div class="img-box-large" style="margin-top:26px;height:220px;">[ 放 产品详情页长图 ]</div>
+</section>
+
+<!-- 4. FACTORY SHOW（重点升级版） -->
+<section class="section" id="factory" style="background:var(--cream2);">
+  <h2>Factory Show · Manufacturing Excellence</h2>
+  <p style="max-width:880px;color:var(--muted);margin-bottom:26px;font-size:14.5px;">
+    Our 10,000㎡ manufacturing base integrates mold development, injection molding, dust-free assembly, aging testing and finished goods warehousing. Every production stage is strictly controlled under ISO9001 and BSCI standards to ensure stable quality and on-time delivery for global B2B clients.
+  </p >
+
+  <!-- 四大工厂图卡 -->
+  <div class="factory-grid">
+    <div class="factory-card">
+      <div class="img-box">[ 放 车间照片：注塑车间 ]</div>
+      <div class="factory-content">
+        <h3>Injection Molding Workshop</h3>
+        <p>Equipped with high-precision injection molding machines and in-house mold maintenance, ensuring stable shell production and consistent appearance for every batch.</p >
+        <div class="factory-tags"><span>Precision Molds</span><span>Auto Injection</span><span>Batch Control</span></div>
+      </div>
     </div>
-    <div class="card">
-      <div class="img-placeholder">[ 产品主图2：APP控制场景图 ]</div>
-      <h4>App Remote Scheduling</h4>
-      <p>Feed and hydrate your pets anytime via smartphone. Ideal for business trips and busy families.</p >
+    <div class="factory-card">
+      <div class="img-box">[ 放 车间照片：无尘组装线 ]</div>
+      <div class="factory-content">
+        <h3>Dust-free Assembly Line</h3>
+        <p>5 standardized assembly lines with ESD protection and SOP workstations. Every worker is trained for pump installation, circuit board testing and shell sealing.</p >
+        <div class="factory-tags"><span>5 Lines</span><span>ESD Protection</span><span>SOP Standard</span></div>
+      </div>
     </div>
-    <div class="card">
-      <div class="img-placeholder">[ 产品主图3：不锈钢碗/UV细节图 ]</div>
-      <h4>Hygienic & Durable</h4>
-      <p>304 stainless steel bowl, detachable structure for easy cleaning, UV sterilization module.</p >
+    <div class="factory-card">
+      <div class="img-box">[ 放 车间照片：老化测试室 ]</div>
+      <div class="factory-content">
+        <h3>Aging Test Room</h3>
+        <p>All finished units undergo continuous aging tests to verify water pump stability, leak-proof performance, anti-dry burn protection and APP connectivity.</p >
+        <div class="factory-tags"><span>100% Aging</span><span>Leak Test</span><span>Pump Stability</span></div>
+      </div>
+    </div>
+    <div class="factory-card">
+      <div class="img-box">[ 放 车间照片：成品仓库 ]</div>
+      <div class="factory-content">
+        <h3>Finished Goods Warehouse</h3>
+        <p>Organized warehouse with barcode management. Supports bulk stock preparation for peak seasons such as Black Friday and Christmas, ensuring fast container loading.</p >
+        <div class="factory-tags"><span>Barcode Mgmt</span><span>Peak Stock</span><span>Fast Loading</span></div>
+      </div>
     </div>
   </div>
-  <div class="img-placeholder" style="margin-top:30px;height:260px;">[ 插入产品详情页长图：痛点→功能→参数→包装→认证 ]</div>
-</section>
-<section id="factory">
-  <h3>Factory Show</h3>
-  <div class="grid">
-    <div class="card"><div class="img-placeholder">[ 注塑车间 ]</div><p>Injection Workshop</p ></div>
-    <div class="card"><div class="img-placeholder">[ 无尘组装线 ]</div><p>Dust-free Assembly Line</p ></div>
-    <div class="card"><div class="img-placeholder">[ 老化测试室 ]</div><p>Aging Test Room</p ></div>
-    <div class="card"><div class="img-placeholder">[ 成品仓库 ]</div><p>Finished Goods Warehouse</p ></div>
+
+  <!-- 品控 + OEM 双栏 -->
+  <div class="qc-layout">
+    <div class="qc-box">
+      <h3>Strict Quality Control Process</h3>
+      <p style="font-size:14px;color:var(--muted);">From incoming materials to final container loading, each step follows documented inspection standards to eliminate defects before shipment.</p >
+      <div class="flow">
+        <span>IQC Incoming</span>→<span>IPQC Assembly</span>→<span>Aging Test</span>→<span>OQC Final Check</span>→<span>Packing</span>→<span>Container Loading</span>
+      </div>
+    </div>
+    <div class="qc-box">
+      <h3>OEM / ODM Customization Process</h3>
+      <p style="font-size:14px;color:var(--muted);">We support private label brands with flexible customization for logo, packaging, manuals, plug specifications and APP interface.</p >
+      <div class="flow">
+        <span>Requirement</span>→<span>Logo &amp; Packaging</span>→<span>Sampling</span>→<span>Approval</span>→<span>Mass Production</span>→<span>Shipment</span>
+      </div>
+    </div>
   </div>
-  <p style="margin-top:20px;"><b>OEM/ODM Process:</b> Logo → Color Box → Manual → Certification → Mass Production</p >
 </section>
-<section id="contact" style="background:#f7f9fc;">
-  <h3>Contact Us</h3>
-  <p>Email: sales@petsmarttech.com | WhatsApp: +86-xxx-xxxx-xxxx</p >
-  <form>
-    <input type="text" placeholder="Your Name">
-    <input type="email" placeholder="Your Email">
-    <input type="text" placeholder="Company">
-    <textarea rows="4" placeholder="Inquiry: quantity, OEM requirements..."></textarea>
-    <button class="btn" type="button">Send Inquiry</button>
-  </form>
+
+<!-- 5. CONTACT US -->
+<section class="section" id="contact">
+  <h2>Contact Us</h2>
+  <div class="contact-grid">
+    <div class="card">
+      <h3>Get in Touch</h3>
+      <p>WhatsApp: +86-xxx-xxxx-xxxx</p >
+      <p>Email: sales@petsmarttech.com</p >
+      <p>Address: xxx Industrial Park, Shenzhen, China</p >
+      <p>Business Hours: Mon-Sat 9:00-18:00</p >
+      <p style="margin-top:10px;"><b>Trade Terms:</b> FOB/CIF/EXW; T/T, L/C</p >
+      <div class="img-box" style="margin-top:16px;height:120px;">[ 放 地图定位截图 ]</div>
+    </div>
+    <div class="form-box">
+      <h3 style="margin-bottom:12px;color:var(--dark);">Request a Quote</h3>
+      <input type="text" placeholder="Your Name">
+      <input type="email" placeholder="Your Email">
+      <input type="text" placeholder="Company Name">
+      <input type="text" placeholder="Quantity / Customization Requirements">
+      <textarea rows="4" placeholder="Message: destination port, packaging, lead time..."></textarea>
+      <button class="btn" type="button">Send Inquiry</button>
+    </div>
+  </div>
 </section>
-<footer>
-  © 2026 PetSmartTech | CE/FCC/RoHS | OEM & ODM Available
-</footer>
+
+<div class="footer">
+  © 2026 PetSmartTech | Smart Pet Combo B2B Official Site | CE/FCC/RoHS | OEM/ODM
+</div>
 </body>
 </html>
